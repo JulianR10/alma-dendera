@@ -200,12 +200,13 @@ body::before {
   pointer-events: none;
   /* Tarjeta hueso plana, sin halos: los radiales claros metían círculos blancos. */
   background: var(--color-primary-soft);
+  /* El centro se mete 1px dentro de cada onda: tope con tope, el borde suavizado de la máscara dejaba una línea. */
   -webkit-mask-image:
     var(--wave-solid-below), var(--wave-solid-above), linear-gradient(black, black);
   -webkit-mask-size:
     100% var(--wave-h),
     100% var(--wave-h),
-    100% calc(100% - var(--wave-h) * 2);
+    100% calc(100% - var(--wave-h) * 2 + 2px);
   -webkit-mask-position:
     top center,
     bottom center,
@@ -215,7 +216,7 @@ body::before {
   mask-size:
     100% var(--wave-h),
     100% var(--wave-h),
-    100% calc(100% - var(--wave-h) * 2);
+    100% calc(100% - var(--wave-h) * 2 + 2px);
   mask-position:
     top center,
     bottom center,
