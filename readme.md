@@ -47,7 +47,7 @@ alma-dendera/
 │   │   ├── Hero.astro           # hero: maga cover, nav, rail, tagline, CTA, menú mobile
 │   │   ├── Sessions.astro       # servicios: título, cards Soundhealing/Reiki, cierre grupal
 │   │   ├── EnLaSala.astro       # "¿Cómo es una sesión?": los 4 pasos sobre la banda beige
-│   │   ├── SobreMi.astro        # "Soy Magalí": silueta + aros de resonancia
+│   │   ├── SobreMi.astro        # "Soy Maga": silueta + aros de resonancia
 │   │   ├── QuoteBand.astro      # banda de frase (Magalí) con slot para foto de fondo
 │   │   ├── Contacto.astro       # WhatsApp, Instagram y ubicación
 │   │   ├── Footer.astro         # marca, navegación completa, redes y disclaimer
@@ -191,7 +191,7 @@ Cálido, claro, sin jerga médica ni espiritual densa. Frases cortas. Aclarar si
 2. **Servicios** — "Tres maneras de volver a vos" (cards Soundhealing/Reiki semitransparentes con foto en blob + cierre grupal con incienso)
 3. **En la sala** — "¿Cómo es una sesión?" en 4 pasos
 4. **Frase** — banda con cita de Magalí
-5. **Sobre mí** — "Soy Magalí", con la silueta montada sobre esa onda
+5. **Sobre mí** — "Soy Maga", con la silueta montada sobre esa onda
 6. **Contacto** — WhatsApp, Instagram y ubicación
 7. **Footer** — marca, redes, disclaimer médico y crédito linkeado
 
