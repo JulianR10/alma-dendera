@@ -279,19 +279,6 @@
     align-items: center;
     justify-content: center;
   }
-  .hero__eyebrow {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.4em;
-  }
-  .hero__eyebrow-pair {
-    display: flex;
-    align-items: baseline;
-    gap: 0.5em;
-  }
-  .hero__eyebrow-pair:first-child .hero__eyebrow-dot {
-    display: inline-block;
-  }
   .hero__tagline {
     line-height: 1.3;
   }
