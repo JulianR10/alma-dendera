@@ -5,7 +5,7 @@ export const SITE = {
   title: 'Alma Dendera — Sound Healing · Reiki Usui',
   description:
     'Sesiones de sound healing y Reiki Usui en CABA con Maga. Un respiro para volver a vos, habitar tu cuerpo y serenar la mente.',
-  whatsapp: '5491100000000',
+  whatsapp: '5491155803918',
   whatsappMessage: 'Hola Maga, quiero consultar por una sesión en Alma Dendera.',
   instagramHandle: 'almadendera',
 } as const;
